@@ -1,4 +1,4 @@
-import { NgOptimizedImage } from '@angular/common';
+import { IMAGE_LOADER, NgOptimizedImage } from '@angular/common';
 import {
   Component,
   computed,
@@ -9,6 +9,7 @@ import {
   linkedSignal,
   signal,
 } from '@angular/core';
+import { Meta } from '@angular/platform-browser';
 import { RouterLink } from '@angular/router';
 import { CountUpDirective } from '../../core/count-up.directive';
 import { ingredientIcon } from '../../core/ingredient-icon';
@@ -69,10 +70,20 @@ export class RecipePage {
   protected readonly cookOpen = signal(false);
 
   constructor() {
+    const meta = inject(Meta);
+    const imageUrl = inject(IMAGE_LOADER);
     effect(() => {
       const r = this.recipe();
       this.ui.barTitle.set(r?.title ?? '');
       this.ui.currentRecipe.set(r?.slug ?? null);
+      if (!r) return;
+      // Link previews (WhatsApp, Telegram, iMessage) read these from the prerendered HTML and need
+      // an absolute image URL; the origin is the GitHub Pages host, the base href comes from the build.
+      const image = new URL(imageUrl({ src: r.image, width: 1200 }), 'https://ngagua.github.io').href;
+      meta.updateTag({ property: 'og:title', content: r.title });
+      meta.updateTag({ property: 'og:description', content: r.blurb });
+      meta.updateTag({ property: 'og:image', content: image });
+      meta.updateTag({ name: 'twitter:card', content: 'summary_large_image' });
     });
     inject(DestroyRef).onDestroy(() => {
       this.ui.barTitle.set('');
