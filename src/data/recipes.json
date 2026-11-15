@@ -4068,5 +4068,101 @@
       "fibre": 7.2,
       "sodium": 1836
     }
+  },
+  {
+    "slug": "tiramisu-overnight-oats",
+    "title": "Tiramisu overnight oats",
+    "blurb": "Coffee-soaked oats under sweet vanilla yoghurt and cocoa. Breakfast that tastes like dessert.",
+    "description": "Oats and chia soaked overnight in milk, strong coffee, maple syrup and vanilla, then topped with sweetened Greek yoghurt and a thick dusting of cocoa, like a tiramisu for breakfast. Make it the night before; 17g of protein a jar.",
+    "categories": ["breakfast"],
+    "tags": ["Overnight", "No cook", "Meal prep"],
+    "image": "/recipes/tiramisu-overnight-oats.jpg",
+    "imageAlt": "A glass jar of tiramisu overnight oats with a white yoghurt layer and a thick cocoa dusting, a gold spoon lifting out a bite",
+    "time": 250,
+    "level": "Easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "group": "Oats",
+        "qty": 90,
+        "unit": "g",
+        "name": "rolled oats"
+      },
+      {
+        "group": "Oats",
+        "qty": 1,
+        "unit": "tbsp",
+        "name": "chia seeds"
+      },
+      {
+        "group": "Oats",
+        "qty": 160,
+        "unit": "ml",
+        "name": "milk"
+      },
+      {
+        "group": "Oats",
+        "qty": 80,
+        "unit": "ml",
+        "name": "strong brewed coffee or espresso (or 1 to 2 tsp instant coffee, with the milk increased to 240ml)"
+      },
+      {
+        "group": "Oats",
+        "qty": 2,
+        "unit": "tbsp",
+        "name": "maple syrup or honey"
+      },
+      {
+        "group": "Oats",
+        "qty": 1,
+        "unit": "tsp",
+        "name": "vanilla extract"
+      },
+      {
+        "group": "Yoghurt topping",
+        "qty": 185,
+        "unit": "g",
+        "name": "Greek yoghurt"
+      },
+      {
+        "group": "Yoghurt topping",
+        "qty": 1,
+        "unit": "tbsp",
+        "name": "maple syrup or honey"
+      },
+      {
+        "group": "Yoghurt topping",
+        "qty": 0.5,
+        "unit": "tsp",
+        "name": "vanilla extract"
+      },
+      {
+        "group": "Yoghurt topping",
+        "qty": 1,
+        "unit": "tbsp",
+        "name": "unsweetened cocoa powder"
+      }
+    ],
+    "steps": [
+      "Stir the oats, chia seeds, milk, coffee (warm or cooled), maple syrup and vanilla together in a bowl or container until well combined. Cover and refrigerate overnight, or for at least 4 hours.",
+      "Shortly before serving, stir the yoghurt, maple syrup and vanilla together in a small bowl until smooth.",
+      "Give the oats a good stir, loosening them with a splash of milk if they are too thick. Divide between two jars or bowls, spoon over the yoghurt and dust generously with the cocoa. Serve cold."
+    ],
+    "nutrition": {
+      "basis": "source",
+      "calories": 386,
+      "protein": 17,
+      "fat": 8,
+      "saturatedFat": 2,
+      "carbs": 62,
+      "sugars": 22,
+      "fibre": 8,
+      "sodium": 151
+    },
+    "source": {
+      "name": "theplantbasedschool.com",
+      "url": "https://theplantbasedschool.com/tiramisu-overnight-oats/"
+    },
+    "added": "2026-11-15"
   }
 ]
