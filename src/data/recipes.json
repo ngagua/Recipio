@@ -4164,5 +4164,96 @@
       "url": "https://theplantbasedschool.com/tiramisu-overnight-oats/"
     },
     "added": "2026-11-15"
+  },
+  {
+    "slug": "blueberry-cottage-cheese-pancakes",
+    "title": "Blueberry cottage cheese pancakes",
+    "blurb": "Cottage cheese pancakes with protein powder in the batter and blueberries folded through.",
+    "description": "Matt West's take on the viral cottage cheese pancakes by @mersgoodeats. Cottage cheese, eggs, milk, butter and maple syrup go in the blender, then into flour and vanilla protein powder, with blueberries folded through. Against the original, 40g of the flour becomes protein powder and blueberries replace the chocolate chips: better macros, and he reckons they taste better too. Makes two serves with around 35g of protein each.",
+    "categories": ["breakfast", "quick", "kid-friendly", "veggie"],
+    "tags": ["High protein", "Pancakes"],
+    "image": "/recipes/blueberry-cottage-cheese-pancakes.jpg",
+    "imageAlt": "A stack of three golden pancakes glistening with syrup on a dark grey plate, held out towards the camera",
+    "time": 20,
+    "level": "Easy",
+    "servings": 2,
+    "ingredients": [
+      {
+        "qty": 125,
+        "unit": "g",
+        "name": "low-fat cottage cheese"
+      },
+      {
+        "qty": 2,
+        "name": "large eggs"
+      },
+      {
+        "qty": 30,
+        "unit": "ml",
+        "name": "light milk"
+      },
+      {
+        "qty": 15,
+        "unit": "g",
+        "name": "light butter, melted"
+      },
+      {
+        "qty": 15,
+        "unit": "ml",
+        "name": "sugar-free maple syrup"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "plain flour"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "name": "vanilla protein powder"
+      },
+      {
+        "qty": 1.5,
+        "unit": "tsp",
+        "name": "baking powder"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "name": "blueberries"
+      },
+      {
+        "unit": "to serve",
+        "name": "sugar-free maple syrup"
+      }
+    ],
+    "steps": [
+      "Put the cottage cheese, eggs, milk, melted butter and maple syrup in a blender and blend until completely smooth.",
+      "In a bowl, mix the flour, protein powder and baking powder.",
+      "Pour the wet ingredients into the dry ones and stir until just combined, then fold through the blueberries.",
+      "Heat a non-stick pan over medium-low heat. Pour in some of the batter and cook until bubbles appear on the surface.",
+      "Flip and cook until golden on the other side. Repeat with the rest of the batter.",
+      "Serve with extra sugar-free maple syrup."
+    ],
+    "video": {
+      "url": "https://www.facebook.com/watch/?v=1004784598677178",
+      "duration": "1:58"
+    },
+    "source": {
+      "name": "Facebook reel (Matt West's version of a recipe by @mersgoodeats)",
+      "url": "https://www.facebook.com/watch/?v=1004784598677178"
+    },
+    "added": "2026-12-18",
+    "nutrition": {
+      "basis": "estimate",
+      "calories": 405,
+      "protein": 35.3,
+      "fat": 11.4,
+      "saturatedFat": 5.3,
+      "carbs": 39.9,
+      "sugars": 7.4,
+      "fibre": 2,
+      "sodium": 1151
+    }
   }
 ]
