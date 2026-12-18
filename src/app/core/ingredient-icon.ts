@@ -1,7 +1,7 @@
 /**
  * Icon per keyword: an emoji where one matches the ingredient, otherwise a CC0 illustration from
- * svgrepo.com in `public/icons`. A keyword matches a whole word (plural or not); the longest match wins, ties go
- * to the earliest.
+ * svgrepo.com (or a simple flat one drawn for the site, like date.svg) in `public/icons`. A keyword
+ * matches a whole word (plural or not); the longest match wins, ties go to the earliest.
  */
 const ICONS: [string, ...string[]][] = [
   ['🧄', 'garlic'],
@@ -58,6 +58,7 @@ const ICONS: [string, ...string[]][] = [
   ['🍎', 'apple'],
   ['🍌', 'banana'],
   ['🫐', 'blueberr'],
+  ['icons/date.svg', 'date', 'medjool'],
   ['🍓', 'strawberr', 'berr'],
   ['🥭', 'mango'],
   ['🍇', 'grape', 'raisins', 'sultana', 'dried fruit'],
@@ -102,7 +103,7 @@ const ICONS: [string, ...string[]][] = [
   ['☕', 'coffee', 'espresso'],
   ['🥜', 'peanut'],
   ['icons/nut.svg', 'walnut', 'pecan', 'almond', 'cashew', 'hazelnut', 'pistachio', 'nut'],
-  ['icons/seeds.svg', 'chia', 'seed', 'sesame', 'pumpkin seed'],
+  ['icons/seeds.svg', 'chia', 'seed', 'sesame', 'pumpkin seed', 'flaxseed', 'linseed'],
   [
     'icons/spice.svg',
     'curry',
@@ -115,6 +116,7 @@ const ICONS: [string, ...string[]][] = [
     "za'atar",
     'zaatar',
     'sumac',
+    'tajín',
     'ranch seasoning',
   ],
   ['icons/cinnamon.svg', 'cinnamon'],

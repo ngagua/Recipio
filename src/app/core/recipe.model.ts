@@ -8,6 +8,7 @@ export const CATEGORIES = [
   { slug: 'veggie', name: 'Veggie', nameKa: 'ვეგეტარიანული' },
   { slug: 'baking', name: 'Baking', nameKa: 'ცხობა' },
   { slug: 'sauces', name: 'Sauces', nameKa: 'სოუსები' },
+  { slug: 'whey-protein', name: 'Whey protein', nameKa: 'ვეი პროტეინი' },
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];

@@ -54,6 +54,7 @@ const FOODS = [
   { keys: ['cottage cheese'], per100: [98, 11, 4.3, 1.7, 3.4, 2.7, 0, 364], tbsp: 15 },
   { keys: ['fat-free cottage cheese'], per100: [72, 10.3, 0.3, 0.2, 6.7, 1.9, 0, 372], tbsp: 15 },
   { keys: ['low-fat cottage cheese'], per100: [80, 12.5, 1.5, 1, 4, 4, 0, 300], tbsp: 15 },
+  { keys: ['reduced-fat cheese'], per100: [300, 27, 21, 13, 1.5, 0.5, 0, 680] },
   { keys: ['protein powder', 'whey protein'], per100: [390, 76, 6, 3.5, 9, 6, 1, 250], tbsp: 8 },
   { keys: ['light evaporated milk'], per100: [110, 7.5, 4, 2.5, 10.5, 10.5, 0, 110], tbsp: 15 },
   { keys: ['feta'], per100: [264, 14, 21, 15, 4.1, 4.1, 0, 917] },
@@ -80,6 +81,8 @@ const FOODS = [
   },
   { keys: ['cooked salmon'], per100: [206, 22, 12, 2.6, 0, 0, 0, 61] },
   { keys: ['beef mince', 'mince'], per100: [137, 21, 5, 2.3, 0, 0, 0, 66] },
+  { keys: ['extra-lean beef mince'], per100: [121, 21.2, 4, 1.7, 0, 0, 0, 66] },
+  { keys: ['turkey mince', 'lean turkey mince'], per100: [150, 18.7, 8.3, 2.3, 0, 0, 0, 70] },
   {
     keys: ['bacon', 'streaky bacon', 'smoked bacon', 'smoked streaky bacon'],
     per100: [400, 13, 38, 13, 0.7, 0, 0, 1500],
@@ -110,6 +113,7 @@ const FOODS = [
   { keys: ['avocado'], per100: [160, 2, 14.7, 2.1, 8.5, 0.7, 6.7, 7], piece: 150 },
   { keys: ['blueberries', 'blueberry'], per100: [57, 0.7, 0.3, 0, 14.5, 10, 2.4, 1] },
   { keys: ['berries', 'mixed berries'], per100: [45, 0.9, 0.4, 0, 10.5, 6, 3.5, 1] },
+  { keys: ['dates', 'medjool dates'], per100: [277, 1.8, 0.2, 0, 75, 66.5, 6.7, 1], piece: 24 },
   {
     keys: ['lemon', 'lemon juice', 'lemons'],
     per100: [22, 0.4, 0.2, 0, 6.9, 2.5, 0.3, 1],
@@ -191,6 +195,8 @@ const FOODS = [
     piece: 170,
   },
   { keys: ['butternut squash', 'squash', 'pumpkin'], per100: [45, 1, 0.1, 0, 11.7, 2.2, 2, 4] },
+  { keys: ['sweetcorn', 'sweet corn'], per100: [86, 3.3, 1.4, 0.2, 17, 5, 2.4, 100] },
+  { keys: ['black beans'], per100: [114, 7.5, 0.4, 0.1, 20, 0.3, 7, 200] },
   {
     keys: ['pepper', 'green pepper', 'red pepper', 'bell pepper', 'peppers'],
     per100: [26, 1, 0.3, 0, 6, 4.2, 2.1, 4],
@@ -236,7 +242,11 @@ const FOODS = [
     handful: 15,
   },
   // grains, pasta, bread
-  { keys: ['oats', 'rolled oats'], per100: [379, 13, 6.5, 1.2, 68, 1, 10, 6], tbsp: 6 },
+  {
+    keys: ['oats', 'rolled oats', 'oat flour'],
+    per100: [379, 13, 6.5, 1.2, 68, 1, 10, 6],
+    tbsp: 6,
+  },
   {
     keys: ['pasta', 'penne', 'spaghetti', 'linguine', 'shells', 'short pasta'],
     per100: [371, 13, 1.5, 0.3, 75, 2.7, 3.2, 6],
@@ -275,6 +285,20 @@ const FOODS = [
   { keys: ['peanut butter'], per100: [588, 25, 50, 10, 20, 9, 6, 430], tbsp: 16 },
   { keys: ['peanuts', 'crushed peanuts'], per100: [567, 26, 49, 7, 16, 4, 8.5, 18], tbsp: 9 },
   { keys: ['chia', 'chia seeds'], per100: [486, 16.5, 30.7, 3.3, 42, 0, 34, 16], tbsp: 12 },
+  { keys: ['pumpkin seeds'], per100: [559, 30, 49, 8.7, 10.7, 1.4, 6, 7], tbsp: 9 },
+  { keys: ['mixed seeds'], per100: [585, 24, 49, 5.5, 10, 1.5, 9, 10], tbsp: 9 },
+  {
+    keys: ['flaxseed', 'ground flaxseed', 'linseed'],
+    per100: [534, 18.3, 42.2, 3.7, 28.9, 1.6, 27.3, 30],
+    tbsp: 7,
+  },
+  { keys: ['pistachios', 'pistachio'], per100: [562, 20.2, 45.3, 5.9, 27.2, 7.7, 10.6, 1] },
+  { keys: ['cashews', 'cashew nuts'], per100: [553, 18.2, 43.9, 7.8, 30.2, 5.9, 3.3, 12] },
+  {
+    keys: ['coconut flakes', 'desiccated coconut'],
+    per100: [660, 6.9, 64.5, 57.2, 23.7, 7.4, 16.3, 37],
+    tbsp: 5,
+  },
   { keys: ['tahini'], per100: [595, 17, 54, 7.5, 21, 0.5, 9, 115], tbsp: 15 },
   {
     keys: ['raisins', 'dried fruit', 'sultanas'],
@@ -300,6 +324,9 @@ const FOODS = [
     drizzle: 5,
   },
   { keys: ['coconut oil'], per100: [892, 0, 99, 83, 0, 0, 0, 0], tbsp: 13.6 },
+  { keys: ['dark chocolate', 'chocolate'], per100: [598, 7.8, 42.6, 24.5, 45.9, 24, 10.9, 20] },
+  { keys: ['cocoa powder', 'cocoa'], per100: [228, 19.6, 13.7, 8.1, 57.9, 1.8, 37, 21], tbsp: 5 },
+  { keys: ['jelly crystals'], per100: [104, 21, 0, 0, 3.5, 0, 0, 1000], piece: 23 },
   { keys: ['honey'], per100: [304, 0.3, 0, 0, 82, 82, 0.2, 4], tbsp: 21 },
   { keys: ['maple syrup', 'maple'], per100: [260, 0, 0.1, 0, 67, 60, 0, 12], tbsp: 20 },
   { keys: ['sugar-free maple syrup'], per100: [20, 0, 0, 0, 8, 0, 0, 90], tbsp: 15 },
@@ -316,6 +343,7 @@ const FOODS = [
     per100: [353, 12.2, 0.5, 0.2, 75.4, 0, 0, 37],
     tbsp: 5,
   },
+  { keys: ['brewed coffee', 'coffee'], per100: [1, 0.1, 0, 0, 0, 0, 0, 2], tbsp: 15 },
   {
     keys: ['soy sauce', 'tamari', 'low-sodium soy sauce', 'low sodium soy sauce'],
     per100: [57, 8, 0.1, 0, 7, 2, 0.8, 3600],
@@ -336,6 +364,11 @@ const FOODS = [
   },
   { keys: ['sugar-free sweet chilli sauce'], per100: [33, 0, 0, 0, 8, 0, 0, 700], tbsp: 15 },
   { keys: ['ketchup', 'tomato ketchup'], per100: [101, 1, 0.1, 0, 27.4, 22.8, 0.3, 907], tbsp: 17 },
+  {
+    keys: ['tomato paste', 'tomato purée', 'tomato puree'],
+    per100: [82, 4.3, 0.5, 0.1, 18.9, 12.2, 4.1, 59],
+    tbsp: 16,
+  },
   { keys: ['mayonnaise', 'mayo'], per100: [680, 1, 75, 11.7, 0.6, 0.6, 0, 635], tbsp: 14 },
   {
     keys: ['light mayonnaise', 'light mayo'],
@@ -402,7 +435,7 @@ const FOODS = [
     tbsp: 9.4,
   },
   {
-    keys: ['chilli powder', 'chili powder'],
+    keys: ['chilli powder', 'chili powder', 'tajín'],
     per100: [318, 12, 17.3, 3.3, 56.6, 10.3, 27.2, 30],
     tbsp: 5.3,
   },

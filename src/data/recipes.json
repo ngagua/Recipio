@@ -4170,7 +4170,7 @@
     "title": "Blueberry cottage cheese pancakes",
     "blurb": "Cottage cheese pancakes with protein powder in the batter and blueberries folded through.",
     "description": "Matt West's take on the viral cottage cheese pancakes by @mersgoodeats. Cottage cheese, eggs, milk, butter and maple syrup go in the blender, then into flour and vanilla protein powder, with blueberries folded through. Against the original, 40g of the flour becomes protein powder and blueberries replace the chocolate chips: better macros, and he reckons they taste better too. Makes two serves with around 35g of protein each.",
-    "categories": ["breakfast", "quick", "kid-friendly", "veggie"],
+    "categories": ["breakfast", "quick", "kid-friendly", "veggie", "whey-protein"],
     "tags": ["High protein", "Pancakes"],
     "image": "/recipes/blueberry-cottage-cheese-pancakes.jpg",
     "imageAlt": "A stack of three golden pancakes glistening with syrup on a dark grey plate, held out towards the camera",
@@ -4254,6 +4254,757 @@
       "sugars": 7.4,
       "fibre": 2,
       "sodium": 1151
+    }
+  },
+  {
+    "slug": "sweet-potato-turkey-lasagna",
+    "title": "Sweet potato turkey lasagna",
+    "blurb": "Lasagna with sweet potato slices for sheets and a blended cottage cheese sauce.",
+    "description": "Kate’s “KICKASS” lasagna: thin rounds of sweet potato stand in for the pasta, layered with a turkey, mushroom and tomato meat sauce and a cheese sauce of cottage cheese, eggs and Parmesan blended smooth. It bakes under foil, then goes under the grill to crisp the top. Eight generous portions, so it is made for meal prep.",
+    "categories": ["dinner", "lunch"],
+    "tags": ["High protein", "Meal prep"],
+    "imageAlt": "A slice of sweet potato lasagna with layers of turkey mince and golden sweet potato, lifted on a spatula against a dark background",
+    "time": 75,
+    "level": "Medium",
+    "servings": 8,
+    "ingredients": [
+      {
+        "group": "Cheese sauce",
+        "qty": 2,
+        "name": "eggs"
+      },
+      {
+        "group": "Cheese sauce",
+        "qty": 450,
+        "unit": "g",
+        "name": "low-fat cottage cheese (2%)"
+      },
+      {
+        "group": "Cheese sauce",
+        "qty": 75,
+        "unit": "g",
+        "name": "Parmesan, grated"
+      },
+      {
+        "group": "Cheese sauce",
+        "qty": 0.25,
+        "unit": "tsp",
+        "name": "paprika"
+      },
+      {
+        "group": "Cheese sauce",
+        "qty": 0.25,
+        "unit": "tsp",
+        "name": "garlic powder"
+      },
+      {
+        "group": "Cheese sauce",
+        "qty": 0.25,
+        "unit": "tsp",
+        "name": "onion powder"
+      },
+      {
+        "group": "Cheese sauce",
+        "unit": "pinch",
+        "name": "salt and pepper"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 900,
+        "unit": "g",
+        "name": "lean turkey mince (or lean beef or chicken mince)"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 1,
+        "name": "onion, chopped"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 3,
+        "unit": "cloves",
+        "name": "garlic, minced"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 170,
+        "unit": "g",
+        "name": "tomato paste"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 175,
+        "unit": "g",
+        "name": "mushrooms, sliced"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 2,
+        "unit": "tsp",
+        "name": "paprika"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 0.25,
+        "unit": "tsp",
+        "name": "chilli powder"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 1,
+        "unit": "tbsp",
+        "name": "Italian seasoning"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 1,
+        "unit": "tsp",
+        "name": "salt"
+      },
+      {
+        "group": "Meat sauce",
+        "qty": 1,
+        "unit": "tsp",
+        "name": "black pepper"
+      },
+      {
+        "group": "To assemble",
+        "qty": 600,
+        "unit": "g",
+        "name": "sweet potatoes (2 large)"
+      },
+      {
+        "group": "To assemble",
+        "qty": 0.5,
+        "unit": "tsp",
+        "name": "avocado oil, for greasing"
+      },
+      {
+        "group": "To assemble",
+        "qty": 25,
+        "unit": "g",
+        "name": "Parmesan, grated"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 220°C and grease a 23 x 33cm baking dish with the avocado oil.",
+      "Slice the sweet potatoes into thin rounds, about 5mm; thinner slices bake faster.",
+      "For the cheese sauce, blend the eggs, cottage cheese, the 75g of Parmesan, the paprika, garlic powder, onion powder, salt and pepper until smooth. Set aside.",
+      "Heat a large pan over medium heat. Add the onion, garlic and the meat seasonings and cook until softened, then stir in the mushrooms and tomato paste.",
+      "Add the turkey and cook, breaking it up, until it is no longer raw. Drain off any excess liquid.",
+      "Layer sweet potato slices, cheese sauce and meat sauce in the dish. Repeat, finishing with cheese sauce, meat sauce and the remaining 25g of Parmesan on top.",
+      "Cover with foil and bake for 40–45 minutes.",
+      "Take off the foil and put the dish under a hot grill for a few minutes to crisp the top."
+    ],
+    "image": "/recipes/sweet-potato-turkey-lasagna.jpg",
+    "video": {
+      "url": "https://www.instagram.com/reel/Dg5KvRhRP_W/",
+      "duration": "1:04"
+    },
+    "source": {
+      "name": "kickassk8 on Instagram",
+      "url": "https://www.instagram.com/reel/Dg5KvRhRP_W/"
+    },
+    "added": "2026-12-18",
+    "nutrition": {
+      "basis": "estimate",
+      "calories": 386,
+      "protein": 37.6,
+      "fat": 15.7,
+      "saturatedFat": 6,
+      "carbs": 25.2,
+      "sugars": 9.3,
+      "fibre": 4.1,
+      "sodium": 823
+    }
+  },
+  {
+    "slug": "strawberry-protein-mousse",
+    "title": "Strawberry protein mousse",
+    "blurb": "Sugar-free strawberry jelly, Greek yoghurt and protein powder, blended and set.",
+    "description": "A whole bowl of pink, airy mousse from three things: a sachet of sugar-free strawberry jelly dissolved in boiling water, fat-free Greek yoghurt and a scoop of vanilla protein powder, blended smooth and left in the fridge for three hours to set. It is one big serving and most of its calories come from protein.",
+    "categories": ["dessert", "whey-protein"],
+    "tags": ["High protein", "Make ahead"],
+    "imageAlt": "A small glass bowl of pale pink strawberry mousse topped with half a strawberry, held in one hand",
+    "time": 190,
+    "level": "Easy",
+    "servings": 1,
+    "ingredients": [
+      {
+        "qty": 250,
+        "unit": "ml",
+        "name": "boiling water"
+      },
+      {
+        "qty": 1,
+        "name": "sachet sugar-free strawberry jelly crystals"
+      },
+      {
+        "qty": 290,
+        "unit": "g",
+        "name": "0% Greek yoghurt"
+      },
+      {
+        "qty": 30,
+        "unit": "g",
+        "name": "vanilla protein powder (1 scoop)"
+      },
+      {
+        "unit": "pinch",
+        "name": "salt"
+      }
+    ],
+    "steps": [
+      "Dissolve the jelly crystals in the boiling water and set aside.",
+      "Blend the yoghurt, the jelly, the protein powder and the salt until smooth.",
+      "Pour into a bowl and refrigerate for 3 hours, until set."
+    ],
+    "image": "/recipes/strawberry-protein-mousse.jpg",
+    "video": {
+      "url": "https://www.instagram.com/p/DhBWyjABC72/",
+      "duration": "0:27"
+    },
+    "source": {
+      "name": "smerkelfitness on Instagram",
+      "url": "https://www.instagram.com/p/DhBWyjABC72/"
+    },
+    "added": "2026-12-18",
+    "nutrition": {
+      "basis": "estimate",
+      "calories": 312,
+      "protein": 57.5,
+      "fat": 3,
+      "saturatedFat": 1.3,
+      "carbs": 13.9,
+      "sugars": 11.1,
+      "fibre": 0.3,
+      "sodium": 564
+    }
+  },
+  {
+    "slug": "loaded-taco-sweet-potato-bake",
+    "title": "Loaded taco sweet potato bake",
+    "blurb": "Mashed roast sweet potato under taco beef, black beans, corn and melted cheese.",
+    "description": "Sweet potatoes roasted until soft and mashed straight into the dish, then covered with extra-lean beef browned in a homemade taco seasoning, black beans, sweetcorn and green chillies, and finished with reduced-fat cheese baked until golden. Coriander and lime go on at the end. It makes six meal-prep portions.",
+    "categories": ["dinner", "lunch"],
+    "tags": ["High protein", "Meal prep"],
+    "imageAlt": "Close-up of a taco bake: browned beef, black beans, sweetcorn and green chillies under melted cheese, scattered with coriander",
+    "time": 85,
+    "level": "Easy",
+    "servings": 6,
+    "ingredients": [
+      {
+        "group": "Sweet potato base",
+        "qty": 1.1,
+        "unit": "kg",
+        "name": "sweet potatoes"
+      },
+      {
+        "group": "Sweet potato base",
+        "unit": "a little",
+        "name": "spray oil"
+      },
+      {
+        "group": "Sweet potato base",
+        "unit": "to taste",
+        "name": "salt and black pepper"
+      },
+      {
+        "group": "Taco beef",
+        "qty": 900,
+        "unit": "g",
+        "name": "extra-lean beef mince (4% fat)"
+      },
+      {
+        "group": "Taco beef",
+        "qty": 2,
+        "unit": "tbsp",
+        "name": "chilli powder"
+      },
+      {
+        "group": "Taco beef",
+        "qty": 2,
+        "unit": "tsp",
+        "name": "ground cumin"
+      },
+      {
+        "group": "Taco beef",
+        "qty": 2,
+        "unit": "tsp",
+        "name": "smoked paprika"
+      },
+      {
+        "group": "Taco beef",
+        "qty": 1.5,
+        "unit": "tsp",
+        "name": "garlic powder"
+      },
+      {
+        "group": "Taco beef",
+        "qty": 1,
+        "unit": "tsp",
+        "name": "onion powder"
+      },
+      {
+        "group": "Taco beef",
+        "qty": 1,
+        "unit": "tsp",
+        "name": "dried oregano"
+      },
+      {
+        "group": "Taco beef",
+        "qty": 1,
+        "unit": "tsp",
+        "name": "salt"
+      },
+      {
+        "group": "Taco beef",
+        "qty": 0.5,
+        "unit": "tsp",
+        "name": "black pepper"
+      },
+      {
+        "group": "Toppings",
+        "qty": 250,
+        "unit": "g",
+        "name": "black beans (one 425g tin, drained and rinsed)"
+      },
+      {
+        "group": "Toppings",
+        "qty": 160,
+        "unit": "g",
+        "name": "sweetcorn"
+      },
+      {
+        "group": "Toppings",
+        "qty": 110,
+        "unit": "g",
+        "name": "diced green chillies (tinned), drained"
+      },
+      {
+        "group": "Toppings",
+        "qty": 170,
+        "unit": "g",
+        "name": "reduced-fat cheese, grated (Mexican blend)"
+      },
+      {
+        "group": "To serve",
+        "unit": "to serve",
+        "name": "fresh coriander"
+      },
+      {
+        "group": "To serve",
+        "qty": 1,
+        "name": "lime, juiced"
+      },
+      {
+        "group": "To serve",
+        "unit": "to serve",
+        "name": "Tajín, optional"
+      },
+      {
+        "group": "To serve",
+        "qty": 180,
+        "unit": "g",
+        "name": "fat-free Greek yoghurt, optional"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200°C. Peel the sweet potatoes and halve them lengthways. Spray the cut sides lightly with oil and lay them cut side down in a large baking dish, then spray the tops and season with salt and pepper.",
+      "Roast uncovered for about 45 minutes, depending on their size, until completely tender.",
+      "Meanwhile, put the beef in a large frying pan over medium-high heat, add the whole seasoning blend and cook, breaking it up, until fully browned, 7–10 minutes.",
+      "Take the sweet potatoes out and flip them over, then mash them with a fork right in the dish into an even layer.",
+      "Spread the beef over the sweet potato, then scatter the black beans, green chillies and corn evenly on top.",
+      "Cover everything with the cheese and bake uncovered at 200°C for 10–15 minutes, until hot through and the cheese is melted and lightly golden.",
+      "Rest for 10 minutes, then scatter with coriander and squeeze over the lime. Divide into six portions and serve with Tajín and Greek yoghurt if you like."
+    ],
+    "image": "/recipes/loaded-taco-sweet-potato-bake.jpg",
+    "video": {
+      "url": "https://www.instagram.com/p/DfkLc10Kico/",
+      "duration": "1:35"
+    },
+    "source": {
+      "name": "adamwolfefitness on Instagram",
+      "url": "https://www.instagram.com/p/DfkLc10Kico/"
+    },
+    "added": "2026-12-18",
+    "nutrition": {
+      "basis": "estimate",
+      "calories": 521,
+      "protein": 47.4,
+      "fat": 13.7,
+      "saturatedFat": 6.5,
+      "carbs": 54.8,
+      "sugars": 10.7,
+      "fibre": 10.4,
+      "sodium": 959
+    }
+  },
+  {
+    "slug": "high-protein-cottage-cheese-pancakes",
+    "title": "High-protein cottage cheese pancakes",
+    "blurb": "Cottage cheese, eggs, oat flour and protein powder, blended and fried. No sugar.",
+    "description": "Everything goes in the blender: low-fat cottage cheese, eggs, oat flour, a scoop of vanilla protein powder, baking powder and vanilla, with cinnamon if you like. Cooked in small rounds over medium-low heat they come out fluffy and golden, with no refined sugar. The batch makes two servings, however many pancakes you get out of it.",
+    "categories": ["breakfast", "quick", "kid-friendly", "veggie", "whey-protein"],
+    "tags": ["High protein", "Pancakes"],
+    "imageAlt": "A tall stack of cottage cheese pancakes on a white plate, topped with strawberries and dripping with syrup",
+    "time": 15,
+    "level": "Easy",
+    "servings": 2,
+    "cover": "whey-protein",
+    "ingredients": [
+      {
+        "qty": 225,
+        "unit": "g",
+        "name": "low-fat cottage cheese"
+      },
+      {
+        "qty": 2,
+        "name": "large eggs"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "name": "oat flour"
+      },
+      {
+        "qty": 30,
+        "unit": "g",
+        "name": "vanilla protein powder (1 scoop)"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tsp",
+        "name": "baking powder"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tsp",
+        "name": "vanilla extract"
+      },
+      {
+        "unit": "pinch",
+        "name": "ground cinnamon, optional"
+      },
+      {
+        "unit": "to serve",
+        "name": "fresh berries"
+      }
+    ],
+    "steps": [
+      "Blend all the ingredients until smooth.",
+      "Heat a non-stick pan over medium-low heat.",
+      "Pour small portions of batter into the pan and cook for 2–3 minutes on each side, until golden and fluffy.",
+      "Serve with fresh berries or your favourite toppings."
+    ],
+    "image": "/recipes/high-protein-cottage-cheese-pancakes.jpg",
+    "video": {
+      "url": "https://www.instagram.com/p/Dfuvt4aNJtA/",
+      "duration": "0:06"
+    },
+    "source": {
+      "name": "lifebeyondsugar on Instagram",
+      "url": "https://www.instagram.com/p/Dfuvt4aNJtA/"
+    },
+    "added": "2026-12-18",
+    "nutrition": {
+      "basis": "estimate",
+      "calories": 333,
+      "protein": 36.3,
+      "fat": 9.9,
+      "saturatedFat": 3.8,
+      "carbs": 23.7,
+      "sugars": 6,
+      "fibre": 2.7,
+      "sodium": 584
+    }
+  },
+  {
+    "slug": "pumpkin-spice-coconut-granola",
+    "title": "Pumpkin spice and coconut granola",
+    "blurb": "Oats, pecans, pumpkin seeds and coconut, spiced and baked into clusters.",
+    "description": "Rolled oats, pumpkin seeds, pecans, ground flaxseed and coconut flakes with cinnamon, ginger and nutmeg, bound with maple syrup and coconut oil and pressed onto a tray so it bakes into crunchy clusters. A batch is fifteen portions. Adam serves each one with 250g of fat-free Greek yoghurt, banana and pear, which turns it into a breakfast with over 30g of protein.",
+    "categories": ["breakfast", "veggie"],
+    "tags": ["Make ahead", "Big batch"],
+    "imageAlt": "A baking tray of freshly baked granola clusters with oats, pecans and pumpkin seeds",
+    "time": 50,
+    "level": "Easy",
+    "servings": 15,
+    "ingredients": [
+      {
+        "qty": 250,
+        "unit": "g",
+        "name": "rolled oats"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "pumpkin seeds"
+      },
+      {
+        "qty": 60,
+        "unit": "g",
+        "name": "pecans, roughly chopped"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "name": "ground flaxseed"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "name": "coconut flakes, unsweetened"
+      },
+      {
+        "qty": 2,
+        "unit": "tsp",
+        "name": "ground cinnamon"
+      },
+      {
+        "qty": 0.75,
+        "unit": "tsp",
+        "name": "ground ginger"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tsp",
+        "name": "ground nutmeg"
+      },
+      {
+        "unit": "pinch",
+        "name": "salt"
+      },
+      {
+        "qty": 80,
+        "unit": "g",
+        "name": "maple syrup"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "name": "coconut oil, melted"
+      },
+      {
+        "qty": 1.5,
+        "unit": "tsp",
+        "name": "vanilla extract"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 160°C and lightly grease a large baking tray with butter, or line it with baking paper.",
+      "Mix the oats, pumpkin seeds, pecans, flaxseed, coconut, spices and salt in a large bowl.",
+      "In a jug, mix the maple syrup, melted coconut oil and vanilla.",
+      "Pour the wet ingredients over the dry ones and mix until everything is evenly coated.",
+      "Spread the mixture on the tray and press it down firmly so it bakes into crunchy clusters.",
+      "Bake for 20–25 minutes, until golden. Keep an eye on the coconut, which browns quickly.",
+      "Leave to cool for at least 15 minutes before breaking it into clusters.",
+      "To serve it as Adam does, top each portion with 250g of 0% Greek yoghurt, 50g of sliced banana and 50g of diced pear."
+    ],
+    "image": "/recipes/pumpkin-spice-coconut-granola.jpg",
+    "video": {
+      "url": "https://www.instagram.com/p/DgKWbXtRMWy/",
+      "duration": "1:18"
+    },
+    "source": {
+      "name": "adamhoad_coaching on Instagram",
+      "url": "https://www.instagram.com/p/DgKWbXtRMWy/"
+    },
+    "added": "2026-12-18",
+    "nutrition": {
+      "basis": "estimate",
+      "calories": 197,
+      "protein": 5.1,
+      "fat": 12.5,
+      "saturatedFat": 5.3,
+      "carbs": 17.9,
+      "sugars": 3.9,
+      "fibre": 3.6,
+      "sodium": 14
+    }
+  },
+  {
+    "slug": "protein-tiramisu-overnight-oats",
+    "title": "Protein tiramisu overnight oats",
+    "blurb": "Coffee and cocoa oats under a Greek yoghurt and protein powder cream.",
+    "description": "Oats and chia soaked in milk, brewed coffee, cocoa and vanilla, sweetened with sugar-free maple syrup, then topped with a cream of Greek yoghurt and protein powder and a dusting of cocoa. Five minutes to make the night before; one jar is a filling breakfast that tastes like dessert.",
+    "categories": ["breakfast", "veggie", "whey-protein"],
+    "tags": ["High protein", "Overnight", "No cook", "Meal prep"],
+    "imageAlt": "A glass dish of overnight oats under a thick dusting of cocoa powder",
+    "time": 125,
+    "level": "Easy",
+    "servings": 1,
+    "ingredients": [
+      {
+        "group": "Oats",
+        "qty": 50,
+        "unit": "g",
+        "name": "rolled oats"
+      },
+      {
+        "group": "Oats",
+        "qty": 1,
+        "unit": "tbsp",
+        "name": "chia seeds"
+      },
+      {
+        "group": "Oats",
+        "qty": 120,
+        "unit": "ml",
+        "name": "milk"
+      },
+      {
+        "group": "Oats",
+        "qty": 60,
+        "unit": "ml",
+        "name": "brewed coffee"
+      },
+      {
+        "group": "Oats",
+        "qty": 1,
+        "unit": "tsp",
+        "name": "sugar-free maple syrup, or more to taste"
+      },
+      {
+        "group": "Oats",
+        "qty": 1,
+        "unit": "tsp",
+        "name": "cocoa powder"
+      },
+      {
+        "group": "Oats",
+        "qty": 0.5,
+        "unit": "tsp",
+        "name": "vanilla extract"
+      },
+      {
+        "group": "Yoghurt topping",
+        "qty": 120,
+        "unit": "g",
+        "name": "Greek yoghurt"
+      },
+      {
+        "group": "Yoghurt topping",
+        "qty": 15,
+        "unit": "g",
+        "name": "vanilla or unflavoured protein powder (½ scoop)"
+      },
+      {
+        "group": "Yoghurt topping",
+        "qty": 1,
+        "unit": "tsp",
+        "name": "sugar-free maple syrup"
+      },
+      {
+        "group": "To finish",
+        "unit": "to serve",
+        "name": "cocoa powder, for dusting"
+      }
+    ],
+    "steps": [
+      "Mix all the oat layer ingredients in a bowl or jar.",
+      "Refrigerate for at least 2 hours, or overnight.",
+      "Mix the Greek yoghurt, protein powder and maple syrup until smooth.",
+      "Spread it over the oats.",
+      "Dust with cocoa powder and serve."
+    ],
+    "image": "/recipes/protein-tiramisu-overnight-oats.jpg",
+    "video": {
+      "url": "https://www.instagram.com/p/DfHWvEYzixi/",
+      "duration": "0:20"
+    },
+    "source": {
+      "name": "cookwithmrdots on Instagram",
+      "url": "https://www.instagram.com/p/DfHWvEYzixi/"
+    },
+    "added": "2026-12-18",
+    "nutrition": {
+      "basis": "estimate",
+      "calories": 509,
+      "protein": 34.9,
+      "fat": 18,
+      "saturatedFat": 8.1,
+      "carbs": 52.8,
+      "sugars": 12,
+      "fibre": 9.8,
+      "sodium": 147
+    }
+  },
+  {
+    "slug": "chocolate-date-rolls",
+    "title": "Chocolate date rolls",
+    "blurb": "Medjool dates, pistachios, cashews and seeds rolled into a log and dipped in dark chocolate.",
+    "description": "Medjool dates warmed in a little butter with pistachios, cashews, mixed seeds and cinnamon until soft enough to mash, rolled into a log, sliced and coated in melted dark chocolate. Cut open, every piece is packed with green pistachios and nuts. The chocolate coat is optional, and slicing is easier if you chill the log first.",
+    "categories": ["dessert", "veggie"],
+    "tags": ["Make ahead"],
+    "imageAlt": "Chocolate-coated date rolls on a speckled green plate, two cut open to show pistachios, cashews and seeds inside",
+    "time": 60,
+    "level": "Easy",
+    "servings": 12,
+    "ingredients": [
+      {
+        "qty": 12,
+        "name": "large Medjool dates, pitted"
+      },
+      {
+        "qty": 75,
+        "unit": "g",
+        "name": "pistachios"
+      },
+      {
+        "qty": 75,
+        "unit": "g",
+        "name": "cashews"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "name": "mixed seeds"
+      },
+      {
+        "qty": 1,
+        "unit": "tbsp",
+        "name": "butter"
+      },
+      {
+        "qty": 1,
+        "unit": "tsp",
+        "name": "ground cinnamon, optional"
+      },
+      {
+        "qty": 200,
+        "unit": "g",
+        "name": "dark chocolate"
+      }
+    ],
+    "steps": [
+      "Melt the butter in a pan over medium heat. Add the dates, nuts, seeds and the cinnamon, if using, and mix.",
+      "Once the dates soften, mash them so everything is mixed together.",
+      "Turn off the heat. Once the mixture has cooled, tip it onto baking paper or cling film and roll it into a log.",
+      "Slice the log into about 12 pieces. Chilling it first makes slicing easier, but you can skip that.",
+      "Melt the chocolate and coat each piece. This step is optional.",
+      "Refrigerate until set."
+    ],
+    "image": "/recipes/chocolate-date-rolls.jpg",
+    "video": {
+      "url": "https://www.instagram.com/p/DfF34TWx4_P/",
+      "duration": "0:16"
+    },
+    "source": {
+      "name": "doctorbowl on Instagram",
+      "url": "https://www.instagram.com/p/DfF34TWx4_P/"
+    },
+    "added": "2026-12-18",
+    "nutrition": {
+      "basis": "estimate",
+      "calories": 282,
+      "protein": 5.2,
+      "fat": 15.7,
+      "saturatedFat": 5.8,
+      "carbs": 33.3,
+      "sugars": 24.1,
+      "fibre": 5,
+      "sodium": 12
     }
   }
 ]
