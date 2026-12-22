@@ -5006,5 +5006,166 @@
       "fibre": 5,
       "sodium": 12
     }
+  },
+  {
+    "slug": "creamy-garlic-cheesy-chicken-and-potatoes",
+    "title": "Creamy garlic cheesy chicken and potatoes",
+    "blurb": "Roast chicken and paprika potatoes in a melted mozzarella sauce, all on one tray.",
+    "description": "A week of lunches from one baking tray: paprika potatoes and red onion go in first, seasoned chicken breast and thighs roast on top, then evaporated milk, garlic and herb cream cheese and mozzarella are stirred through while the tray is still hot, so the sauce makes itself. Eight portions and very little washing up.",
+    "categories": ["dinner", "lunch"],
+    "tags": ["High protein", "Chicken", "Meal prep", "Sheet pan"],
+    "image": "/recipes/creamy-garlic-cheesy-chicken-and-potatoes.jpg",
+    "imageAlt": "A wooden spoon lifting cubes of chicken and potato in a creamy orange sauce from a baking tray, trailing strings of melted cheese",
+    "time": 70,
+    "level": "Easy",
+    "servings": 8,
+    "ingredients": [
+      {
+        "group": "For the chicken",
+        "qty": 800,
+        "unit": "g",
+        "name": "chicken breast, cubed"
+      },
+      {
+        "group": "For the chicken",
+        "qty": 800,
+        "unit": "g",
+        "name": "boneless chicken thighs, cubed"
+      },
+      {
+        "group": "For the chicken",
+        "qty": 3,
+        "unit": "tsp",
+        "name": "salt"
+      },
+      {
+        "group": "For the chicken",
+        "qty": 5,
+        "unit": "tsp",
+        "name": "dried Italian herbs"
+      },
+      {
+        "group": "For the chicken",
+        "qty": 4,
+        "unit": "tsp",
+        "name": "garlic powder"
+      },
+      {
+        "group": "For the chicken",
+        "qty": 4,
+        "unit": "tsp",
+        "name": "onion powder"
+      },
+      {
+        "group": "For the chicken",
+        "qty": 4,
+        "unit": "tsp",
+        "name": "paprika"
+      },
+      {
+        "group": "For the chicken",
+        "qty": 6,
+        "unit": "tsp",
+        "name": "olive oil"
+      },
+      {
+        "group": "Crispy potatoes",
+        "qty": 1600,
+        "unit": "g",
+        "name": "potatoes, cubed"
+      },
+      {
+        "group": "Crispy potatoes",
+        "qty": 400,
+        "unit": "g",
+        "name": "red onion, chopped"
+      },
+      {
+        "group": "Crispy potatoes",
+        "qty": 3,
+        "unit": "tsp",
+        "name": "dried Italian herbs"
+      },
+      {
+        "group": "Crispy potatoes",
+        "qty": 3,
+        "unit": "tsp",
+        "name": "garlic powder"
+      },
+      {
+        "group": "Crispy potatoes",
+        "qty": 2,
+        "unit": "tsp",
+        "name": "chilli flakes"
+      },
+      {
+        "group": "Crispy potatoes",
+        "qty": 3,
+        "unit": "tsp",
+        "name": "paprika"
+      },
+      {
+        "group": "Crispy potatoes",
+        "qty": 3,
+        "unit": "tsp",
+        "name": "olive oil, or cooking spray"
+      },
+      {
+        "group": "Creamy sauce",
+        "qty": 400,
+        "unit": "ml",
+        "name": "evaporated milk (or regular milk)"
+      },
+      {
+        "group": "Creamy sauce",
+        "qty": 250,
+        "unit": "g",
+        "name": "light cream cheese, garlic and herb flavour"
+      },
+      {
+        "group": "Creamy sauce",
+        "qty": 120,
+        "unit": "g",
+        "name": "mozzarella, grated"
+      },
+      {
+        "group": "To finish",
+        "unit": "to serve",
+        "name": "fresh parsley, finely chopped"
+      },
+      {
+        "group": "To finish",
+        "unit": "to serve",
+        "name": "Parmesan, grated (optional)"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 200°C. Put the chicken in a bowl with the salt, Italian herbs, garlic powder, onion powder, paprika and olive oil. Mix until evenly coated and set aside.",
+      "Spread the potatoes and red onion over a large lined baking tray, about 41 x 36cm and 5cm deep. Add the Italian herbs, garlic powder, chilli flakes, paprika and olive oil, mix well and spread out evenly. Bake for 20 to 22 minutes; they do not need to be fully cooked yet.",
+      "Spread the chicken over the potatoes in a single layer, spray with a little oil and bake for another 25 minutes, until the chicken is cooked through and still juicy.",
+      "Take the tray out of the oven and add the evaporated milk, cream cheese and mozzarella straight away.",
+      "Stir until everything is coated and the cheese has melted; the heat left in the tray thickens the sauce.",
+      "Scatter over the parsley, and the Parmesan if using. Serve, or divide between 8 containers for the week."
+    ],
+    "video": {
+      "url": "https://www.facebook.com/watch/?v=2019053808776273",
+      "duration": "0:56"
+    },
+    "source": {
+      "name": "Facebook reel (recipe by Jalalsamfit)",
+      "url": "https://www.facebook.com/watch/?v=2019053808776273"
+    },
+    "added": "2026-12-22",
+    "nutrition": {
+      "basis": "estimate",
+      "calories": 639,
+      "protein": 57.7,
+      "fat": 22.3,
+      "saturatedFat": 8.8,
+      "carbs": 51.7,
+      "sugars": 10.9,
+      "fibre": 6.9,
+      "sodium": 1270
+    }
   }
 ]

@@ -56,6 +56,8 @@ const FOODS = [
   { keys: ['low-fat cottage cheese'], per100: [80, 12.5, 1.5, 1, 4, 4, 0, 300], tbsp: 15 },
   { keys: ['reduced-fat cheese'], per100: [300, 27, 21, 13, 1.5, 0.5, 0, 680] },
   { keys: ['protein powder', 'whey protein'], per100: [390, 76, 6, 3.5, 9, 6, 1, 250], tbsp: 8 },
+  { keys: ['light cream cheese'], per100: [151, 7.5, 11, 7.4, 5.2, 5.2, 0, 300], tbsp: 15 },
+  { keys: ['evaporated milk'], per100: [134, 6.8, 7.6, 4.6, 10, 10, 0, 106], tbsp: 15 },
   { keys: ['light evaporated milk'], per100: [110, 7.5, 4, 2.5, 10.5, 10.5, 0, 110], tbsp: 15 },
   { keys: ['feta'], per100: [264, 14, 21, 15, 4.1, 4.1, 0, 917] },
   { keys: ['halloumi'], per100: [321, 22, 25, 17, 2.2, 1.5, 0, 1100] },
@@ -94,8 +96,15 @@ const FOODS = [
   },
   { keys: ['frankfurter'], per100: [290, 11, 26, 9.5, 2.5, 1, 0, 1000], piece: 45 },
   {
-    keys: ['chicken', 'chicken breast', 'chicken thigh', 'chicken thighs'],
+    keys: ['chicken'],
     per100: [165, 25, 6.5, 1.8, 0, 0, 0, 70],
+    piece: 150,
+  },
+  // raw, boneless and skinless, as recipes weigh them
+  { keys: ['chicken breast'], per100: [120, 22.5, 2.6, 0.6, 0, 0, 0, 45], piece: 150 },
+  {
+    keys: ['chicken thigh', 'chicken thighs'],
+    per100: [121, 19.7, 4.1, 1.1, 0, 0, 0, 95],
     piece: 150,
   },
   // weighed on the bone, which is about 30% of it
